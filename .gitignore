@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files — NEVER commit these
+.env
+**/.env
+.env.local
+.env.production
+
+# Build output
+dist/
+build/
+**/dist/
+
+# Uploads (user-generated content — not committed)
+uploads/
+**/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
