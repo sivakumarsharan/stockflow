@@ -12,7 +12,6 @@
 
 A full-stack inventory management system built with the **MERN stack**. StockFlow enables businesses to manage products, track stock movements, process goods received notes (GRN), and issue stock — all from a clean, responsive interface.
 
-> **Live Demo:** *(coming soon)*  
 > **API Docs (Swagger):** `http://localhost:5000/api-docs` *(run locally)*
 
 ---
@@ -131,16 +130,6 @@ Express API (Port 5000)
             ▼
         MongoDB (stockflow database)
 ```
-
----
-
-## Screenshots
-
-> *Add your screenshots here — see the Contributing section for guidance.*
-
-| Dashboard | Products | GRN Detail |
-|---|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Products](docs/screenshots/products.png) | ![GRN](docs/screenshots/grn.png) |
 
 ---
 
